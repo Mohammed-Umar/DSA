@@ -4,14 +4,9 @@ class Solution {
 
         int tot_cells = n * n;
 
-        if((tot_cells * w) <= maxWeight) {
-            return tot_cells;
-        }
+        int result = ((tot_cells * w) <= maxWeight) ? tot_cells : maxWeight / w;
         
-        else {
-            return maxWeight / w;
-        }
-
+        return result;
 
     }
 }
